@@ -1,5 +1,6 @@
 import  Navbar  from "../../Components/Navbar.jsx"
 import Fatures from "../../Components/home/Features.jsx"
+import HowItWorks from "../../Components/home/HowItWorks.jsx"
 import Button from "../../Components/Button.jsx"
 
 export default function Home(){
@@ -26,6 +27,7 @@ export default function Home(){
                 </div>
             </section>
             <Fatures/>
+            <HowItWorks/>
         </>
     )
 }

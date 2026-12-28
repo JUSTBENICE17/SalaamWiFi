@@ -79,34 +79,27 @@ body {
   gap: 0.75rem;
 }
 
-.quicklinks button {
-  padding: 0.55rem 1.1rem;
-  border: 1px solid transparent;
-  border-radius: 8px;
-  background: transparent;
-  color: var(--muted);
-  font: 500 0.9rem "Inter", system-ui, sans-serif;
-  cursor: pointer;
-  transition: color 0.2s, filter 0.2s;
+.btn {
+    padding: 0.55rem 1.1rem;
+    border: none;
+    border-radius: 8px;
+    font: 500 0.9rem  "Inter", system-ui, sans-serif;
+    color: var(--text);
+    cursor: pointer;
 }
-
-.quicklinks button:hover {
-  color: var(--text);
+.btn-primary{
+    background-color: var(--primary);
 }
-
-/* "Get Started" */
-.quicklinks button:last-child {
-  background: var(--gradient);
-  color: var(--text);
+.btn-ghost{
+    background: transparent;
+    color: var(--muted);
 }
-
-.quicklinks button:last-child:hover {
-  filter: brightness(1.15);
+.btn:hover{
+    filter: brightness(1.15);
 }
-
-.quicklinks button:focus-visible {
-  outline: 2px solid var(--primary);
-  outline-offset: 2px;
+.btn:focus-visible{
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
 }
 
 @media (max-width: 768px) {
@@ -120,4 +113,63 @@ body {
     justify-content: center;
     gap: 1.25rem;
   }
+}
+
+
+/** Hero section styling*/
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: clamp(3rem, 10vh, 6rem) 1.25rem;
+  text-align: center;
+}
+
+.hero-descr {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  max-width: 42rem;
+}
+
+.hero-descr h1 {
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.hero-descr p {
+  max-width: 34rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+/* "All in One" */
+.hero-descr button {
+  padding: 0.35rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font: 500 0.85rem "Inter", system-ui, sans-serif;
+}
+
+.somequicks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.somequicks .btn {
+  padding: 0.8rem 1.5rem;
+}
+
+.somequicks .btn-ghost {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
 }

@@ -1,4 +1,5 @@
 import logo from '../assets/logo.svg'
+import Button from './Button.jsx'
 export default function Navbar(){
 
     const navlinks = [ 'Home', 'Features', 'How It Works', 'Pricing']
@@ -9,7 +10,9 @@ export default function Navbar(){
     ))
 
     const actions = quickactions.map((action) => (
-        <button key={action}>{action}</button>
+        <Button key={action} variant={action === 'Login' ? 'ghost' : 'primary'}>
+            {action}
+        </Button>
     ))
 
     return(

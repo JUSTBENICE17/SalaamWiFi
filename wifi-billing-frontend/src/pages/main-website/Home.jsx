@@ -1,6 +1,10 @@
 import  Navbar  from "../../Components/Navbar.jsx"
 import Fatures from "../../Components/home/Features.jsx"
 import HowItWorks from "../../Components/home/HowItWorks.jsx"
+import Pricing from "../../Components/home/Pricing.jsx"
+import FAQ from "../../Components/home/FAQ.jsx"
+import CTA from "../../Components/home/CTA.jsx"
+import Footer from "../../Components/Footer.jsx"
 import Button from "../../Components/Button.jsx"
 
 export default function Home(){
@@ -28,6 +32,10 @@ export default function Home(){
             </section>
             <Fatures/>
             <HowItWorks/>
+            <Pricing/>
+            <FAQ/>
+            <CTA/>
+            <Footer/>
         </>
     )
 }
